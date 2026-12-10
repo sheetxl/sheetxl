@@ -11,10 +11,10 @@
   },
   "dependencies": {
     "@sheetxl/runner": "workspace:*",
-    "@sheetxl/sdk": "^1.0.7"
+    "@sheetxl/sdk": "^1.0.8"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
-    "sheetxl": "^1.0.7"
+    "sheetxl": "^1.0.8"
   }
 }
