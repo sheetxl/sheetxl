@@ -38,9 +38,9 @@
     "coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@sheetxl/react": "^1.0.8",
-    "@sheetxl/scripting-react": "^1.0.8",
-    "@sheetxl/sdk": "^1.0.8",
+    "@sheetxl/react": "^1.0.9",
+    "@sheetxl/scripting-react": "^1.0.9",
+    "@sheetxl/sdk": "^1.0.9",
     "@sheetxl/studio-mui": "workspace:*",
     "@sheetxl/utils": "workspace:*",
     "@sheetxl/utils-mui": "workspace:*",
